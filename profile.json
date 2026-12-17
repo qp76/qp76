@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "login": "qp76",
+  "seed": "#808080",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "streak",
+    "wave"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Nord",
+    "subtitle": "Full-stack developer",
+    "typing": false,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "code",
+        "label": "JavaScript · TypeScript"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "dns",
+        "label": "Back ends and APIs"
+      },
+      {
+        "icon": "smart_toy",
+        "label": "Discord bots"
+      },
+      {
+        "icon": "android",
+        "label": "Android with Kotlin"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Web",
+        "items": [
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:express",
+            "label": "Express"
+          },
+          {
+            "icon": "brand:graphql",
+            "label": "GraphQL"
+          }
+        ]
+      },
+      {
+        "title": "Data and tools",
+        "items": [
+          {
+            "icon": "brand:mongodb",
+            "label": "MongoDB"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:redis",
+            "label": "Redis"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "kick",
+      "xNord"
+    ],
+    "overrides": {
+      "kick": {
+        "text": "Native Android client for Kick, built with Jetpack Compose."
+      },
+      "xNord": {
+        "text": "My portfolio site."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "language",
+        "url": "https://x-nord-lemon.vercel.app/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/258244908970672128"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": []
+  }
+}
