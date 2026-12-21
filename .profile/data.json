@@ -1,5 +1,5 @@
 {
- "key": "bbed79b3",
+ "key": "1b15493b",
  "stars": 2,
  "contributions": 301,
  "repos": 6,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "Kotlin",
-   1018545
+   1026181
   ],
   [
    "TypeScript",
@@ -101,9 +101,13 @@
    {
     "c": 1,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
