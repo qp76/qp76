@@ -1,5 +1,5 @@
 {
- "key": "1b15493b",
+ "key": "6426b151",
  "stars": 2,
  "contributions": 301,
  "repos": 6,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "Kotlin",
-   1026181
+   1051037
   ],
   [
    "TypeScript",
@@ -123,22 +123,36 @@
   {
    "name": "kick",
    "url": "https://github.com/qp76/kick",
-   "text": "",
+   "text": "Kick Lite is a fast, lightweight Android client for Kick.com, built with Jetpack Compose and Material 3 Expressive. Live chat, badges, themes, liquid glass UI and a built-in updater.",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
-   "topics": []
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "kotlin-android",
+    "live-streaming",
+    "material3"
+   ]
   }
  ],
  "all": [
   {
    "name": "kick",
    "url": "https://github.com/qp76/kick",
-   "text": "",
+   "text": "Kick Lite is a fast, lightweight Android client for Kick.com, built with Jetpack Compose and Material 3 Expressive. Live chat, badges, themes, liquid glass UI and a built-in updater.",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
-   "topics": []
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "kotlin-android",
+    "live-streaming",
+    "material3"
+   ]
   },
   {
    "name": "Diamond-host",
