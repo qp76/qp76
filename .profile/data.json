@@ -1,6 +1,6 @@
 {
- "key": "42494610",
- "stars": 2,
+ "key": "b0a0ac11",
+ "stars": 1,
  "contributions": 301,
  "repos": 6,
  "followers": 1,
@@ -129,7 +129,7 @@
    "url": "https://github.com/qp76/kick",
    "text": "Kick Lite is a fast, lightweight Android client for Kick.com, built with Jetpack Compose and Material 3 Expressive. Live chat, badges, themes, liquid glass UI and a built-in updater.",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -142,22 +142,6 @@
   }
  ],
  "all": [
-  {
-   "name": "kick",
-   "url": "https://github.com/qp76/kick",
-   "text": "Kick Lite is a fast, lightweight Android client for Kick.com, built with Jetpack Compose and Material 3 Expressive. Live chat, badges, themes, liquid glass UI and a built-in updater.",
-   "fork": false,
-   "stars": 1,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "kotlin-android",
-    "live-streaming",
-    "material3"
-   ]
-  },
   {
    "name": "Diamond-host",
    "url": "https://github.com/qp76/Diamond-host",
@@ -175,6 +159,22 @@
    "stars": 0,
    "language": "TypeScript",
    "topics": []
+  },
+  {
+   "name": "kick",
+   "url": "https://github.com/qp76/kick",
+   "text": "Kick Lite is a fast, lightweight Android client for Kick.com, built with Jetpack Compose and Material 3 Expressive. Live chat, badges, themes, liquid glass UI and a built-in updater.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "kotlin-android",
+    "live-streaming",
+    "material3"
+   ]
   },
   {
    "name": "xNord",
